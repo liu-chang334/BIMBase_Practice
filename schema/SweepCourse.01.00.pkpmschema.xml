@@ -1,0 +1,13 @@
+<PKPMSchema schemaname="SweepCourse" displayLabel="扫掠体作业" namespaceprefix="" version="01.00" description="课程作业扫掠体" identification="83962451703" xmlns="http://www.pkpm.cn/schemas/PKPM.BIMSXML.2.0">
+  <PKPMSchemaReference schemaname="PBM_CommonData" version="01.00" namespaceprefix="PBM_CD" />
+  <PKPMEntity entityname="CourseSweep" entitydisplayname="扫掠体" description="圆截面路径扫掠体" isStruct="False" isdomain="True">
+    <BaseClass>PBM_CD:PBGraphicElement</BaseClass>
+    <PKPMProperty propertyname="StartPoint" propertytype="point3d" displayLabel="路径起点" description="" />
+    <PKPMProperty propertyname="MiddlePoint" propertytype="point3d" displayLabel="路径中间点" description="" />
+    <PKPMProperty propertyname="EndPoint" propertytype="point3d" displayLabel="路径终点" description="" />
+    <PKPMProperty propertyname="SectionRadius" propertytype="double" displayLabel="截面半径" description="" />
+    <PKPMProperty propertyname="SweepTitle" propertytype="string" displayLabel="构件名称" description="" />
+    <PKPMProperty propertyname="RgbColor" propertytype="int" displayLabel="显示颜色" description="" />
+    <PKPMProperty propertyname="LineWeight" propertytype="int" displayLabel="线宽" description="" />
+  </PKPMEntity>
+</PKPMSchema>

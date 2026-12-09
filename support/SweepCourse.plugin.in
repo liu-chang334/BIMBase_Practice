@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BIMBasePlugins>
+  <Plugin>
+    <Name>SweepCourse</Name>
+    <Description>扫掠体课程作业</Description>
+    <VendorId>SweepCourse</VendorId>
+    <PluginId>A744AB45-08ED-4D9A-A498-5DB5915E3DF1</PluginId>
+    <PluginSDKVersion>1.2.4</PluginSDKVersion>
+    <PluginVersion>1.0.0</PluginVersion>
+    <EntryAssembly>$<TARGET_FILE:BIMBaseSweep></EntryAssembly>
+    <SchemaPath>$<TARGET_FILE_DIR:BIMBaseSweep>/Schemas</SchemaPath>
+    <SchemaVersion>1.0</SchemaVersion>
+    <ActionChDomainKeys>All</ActionChDomainKeys>
+    <LoadStatus>true</LoadStatus>
+  </Plugin>
+</BIMBasePlugins>

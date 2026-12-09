@@ -1,0 +1,7 @@
+{
+    "cmake.cmakePath": "D:/Program Files/CMake/bin/cmake.exe",
+    "cmake.configureSettings": {
+        "BIMBASE_SDK_ROOT": "D:/Program Files (x86)/BIMBase建模软件2025R1.0_SDK V1.6",
+        "Qt6_DIR": "D:/Qt/6.9.1/msvc2022_64/lib/cmake/Qt6"
+    }
+}
